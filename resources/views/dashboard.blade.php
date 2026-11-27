@@ -31,6 +31,11 @@
                 <p class="text-muted mb-0">
                     Rol asignado: <span class="badge bg-dark text-uppercase">{{ auth()->user()->role->nombre }}</span>
                 </p>
+                
+<p class="text-secondary">
+    Correo: {{ auth()->user()->email }}<br>
+    Último acceso: {{ auth()->user()->ultimo_acceso?->format('d/m/Y H:i') }}
+</p>
             </div>
         </div>
     </main>

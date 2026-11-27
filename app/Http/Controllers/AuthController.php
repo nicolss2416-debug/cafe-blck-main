@@ -38,7 +38,7 @@ class AuthController extends Controller
         }
 
         return back()->withErrors([
-            'email' => 'Las credenciales ingresadas no son válidas o la cuenta está inactiva.',
+            'email' => 'Revisa tus datos y intentalo de nuevo evelyn gaviria',
         ])->onlyInput('email');
     }
 
